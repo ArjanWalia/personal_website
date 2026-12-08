@@ -55,29 +55,6 @@ export type Activity = {
 };
 
 export const activities: Activity[] = [
-{
-  "name": "Agent-Secure",
-  "filter": "Projects",
-  "label": "AI & Security",
-  "title": "Agent-Secure: Security for Autonomous AI Agents",
-  "description": "I developed a security framework that checks AI assistants’ actions before they access files or run commands, with a dashboard for monitoring risks and approving actions.",
-  "sections": [
-    {
-      "heading": "What I built",
-      "list": [
-        "Safeguards that flag suspicious activity, protect sensitive information, and pause risky actions for human approval.",
-        "Contextual intent-alignment checks, data-sensitivity scanners, anomaly freezes, and adaptive token limits.",
-        "A dashboard with risk gauges, approval controls, and an execution workspace."
-      ]
-    },
-    {
-      "heading": "Recognition",
-      "list": [
-        "First Prize, Voice Cursor Hackathon · June 2026"
-      ]
-    }
-  ]
-},
   {
     name: "Open Hearth",
     filter: "Projects",
@@ -160,6 +137,29 @@ export const activities: Activity[] = [
     description:
       "Amid rising mental health crises in US high school students, I am working on the idea of an accessible and private app to help students manage stress through adaptive music.",
   },
+{
+  "name": "Agent-Secure",
+  "filter": "Projects",
+  "label": "AI & Security",
+  "title": "Agent-Secure: Security for Autonomous AI Agents",
+  "description": "I developed a security framework that checks AI assistants’ actions before they access files or run commands, with a dashboard for monitoring risks and approving actions.",
+  "sections": [
+    {
+      "heading": "What I built",
+      "list": [
+        "Safeguards that flag suspicious activity, protect sensitive information, and pause risky actions for human approval.",
+        "Contextual intent-alignment checks, data-sensitivity scanners, anomaly freezes, and adaptive token limits.",
+        "A dashboard with risk gauges, approval controls, and an execution workspace."
+      ]
+    },
+    {
+      "heading": "Recognition",
+      "list": [
+        "First Prize, Voice Cursor Hackathon · June 2026"
+      ]
+    }
+  ]
+},
   {
     name: "IEEE",
     filter: "Research",
