@@ -139,6 +139,7 @@ export const activities: Activity[] = [
   },
 {
   "name": "Agent-Secure",
+  "image": "/photos/agent-secure.svg",
   "filter": "Projects",
   "label": "AI & Security",
   "title": "Agent-Secure: Security for Autonomous AI Agents",

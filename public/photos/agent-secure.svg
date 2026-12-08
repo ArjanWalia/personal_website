@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Agent-Secure</title>
+  <desc id="desc">A brown shield with a check mark above the Agent-Secure wordmark on a warm cream background.</desc>
+  <rect width="960" height="600" fill="#efe6d6"/>
+  <g fill="none" stroke="#8b5a2b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 123 561 155v70c0 59-39 99-81 121-42-22-81-62-81-121v-70z"/>
+    <path d="m445 231 25 25 48-53"/>
+  </g>
+  <text x="480" y="427" text-anchor="middle" fill="#2c2620" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="600" letter-spacing="-1">Agent-Secure</text>
+  <path d="M450 463h60" stroke="#8b5a2b" stroke-width="3"/>
+</svg>
