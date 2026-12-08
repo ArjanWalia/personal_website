@@ -48,10 +48,10 @@ export const awardGroups: AwardGroup[] = [
     ],
     awards: [
       {
-        title: "IEEE publication: “Lightweight Underwater Acoustic Classification of Vessel Propulsion Sources”", titleEs: "Publicación del IEEE: “Lightweight Underwater Acoustic Classification of Vessel Propulsion Sources”",
+        title: "Accepted by IEEE: “Lightweight Underwater Acoustic Classification of Vessel Propulsion Sources”", titleEs: "Aceptado por IEEE: “Lightweight Underwater Acoustic Classification of Vessel Propulsion Sources”",
       },
       {
-        title: "IEEE publication: “Toward a Quality-Gated Smartphone System for Stress-Aware Music Intervention”", titleEs: "Publicación del IEEE: “Toward a Quality-Gated Smartphone System for Stress-Aware Music Intervention”",
+        title: "Accepted by IEEE: “Toward a Quality-Gated Smartphone System for Stress-Aware Music Intervention”", titleEs: "Aceptado por IEEE: “Toward a Quality-Gated Smartphone System for Stress-Aware Music Intervention”",
       },
       {
         title: "First Prize, Voice Cursor Hackathon · June 2026", titleEs: "Primer premio, Voice Cursor Hackathon · junio de 2026",

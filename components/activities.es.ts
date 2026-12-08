@@ -17,11 +17,37 @@ type Text = Pick<Activity, "label" | "title" | "description"> &
 
 /** Spanish text for each card, keyed by the card's `name`. Media and layout come from the English card. */
 export const activityTextEs: Record<string, Text> = {
+"Agent-Secure": {
+  "label": "IA y seguridad",
+  "title": "Agent-Secure: seguridad para agentes autónomos de IA",
+  "description": "Desarrollé un sistema de seguridad que revisa las acciones de asistentes de IA antes de que accedan a archivos o ejecuten comandos, con un panel para supervisar riesgos y aprobar acciones.",
+  "sections": [
+    {
+      "heading": "Lo que creé",
+      "list": [
+        "Medidas de seguridad que detectan actividad sospechosa, protegen información sensible y pausan acciones riesgosas para solicitar aprobación humana.",
+        "Comprobaciones de alineación con la intención contextual, análisis de sensibilidad de datos, bloqueos por anomalías y límites adaptativos de tokens.",
+        "Un panel con indicadores de riesgo, controles de aprobación y un espacio de ejecución."
+      ]
+    },
+    {
+      "heading": "Reconocimiento",
+      "list": [
+        "Primer premio, Voice Cursor Hackathon · junio de 2026"
+      ]
+    }
+  ]
+},
+"Blue Ocean": {
+  "label": "Emprendimiento",
+  "title": "Minicurso Blue Ocean Student Entrepreneurs",
+  "description": "Completé el minicurso Blue Ocean Student Entrepreneurs y obtuve un certificado."
+},
   "Open Hearth": {
     label: "Tecnología accesible",
-    title: "Open Hearth: un micrófono abierto para cada músico",
+    title: "OpenHearth: un micrófono abierto para cada músico",
     description:
-      "Un micrófono abierto en línea y gratuito para músicos neurodivergentes y subrepresentados: sin toxicidad, sin juicios, sin presión. Open Hearth ya conecta a más de 120 músicos y oyentes en India y Estados Unidos.",
+      "Un micrófono abierto en línea y gratuito para músicos neurodivergentes y subrepresentados: sin toxicidad, sin juicios, sin presión. OpenHearth ya conecta a más de 150 músicos y oyentes en India y Estados Unidos.",
     sections: [
       {
         heading: "Lo que creé",
@@ -34,7 +60,10 @@ export const activityTextEs: Record<string, Text> = {
       {
         heading: "Resultados reales",
         list: [
-          "Más de 120 usuarios en la plataforma, entre músicos y público.",
+          "Más de 150 usuarios en la plataforma, entre músicos y público.",
+          "Organicé cinco conciertos en vivo entre Estados Unidos e India.",
+          "Los 16 músicos tuvieron su primera oportunidad de actuar ante un público global.",
+          "El 50 % de los músicos expresó interés en volver a actuar.",
           "Añadí un chat monitoreado por IA para comentarios tóxicos y reescribí la difusión según la misión de cada organización sin fines de lucro y las necesidades de sus usuarios, ambos en respuesta a los primeros comentarios.",
         ],
       },
@@ -104,7 +133,7 @@ export const activityTextEs: Record<string, Text> = {
       {
         heading: "Resultados reales",
         list: [
-          "Aceptado para publicación en IEEE SoutheastCon 2027.",
+          "Aceptado para publicación por IEEE.",
           "92 % de precisión en pruebas al clasificar cinco motores de embarcación (cuatro motores fueraborda de combustión y uno eléctrico) a partir de audio submarino.",
           "Un modelo de regresión logística de 1 KB igualó a una red neuronal de 3,2 MB: unas 3.000 veces más pequeño y adecuado para sensores oceánicos de bajo consumo.",
         ],
@@ -133,7 +162,7 @@ export const activityTextEs: Record<string, Text> = {
       {
         heading: "Resultados reales",
         list: [
-          "Aceptado para publicación en IEEE SoutheastCon 2027.",
+          "Aceptado para publicación por IEEE.",
           "94 % de precisión al distinguir estados de calma y estrés en datos de señal cardíaca de muñeca.",
           "Frecuencia cardíaca a partir de video de la cámara del smartphone con un error promedio de 6,5 BPM, con un control de calidad que descarta grabaciones inutilizables con un 78 % de precisión.",
           "Repliqué un estudio musical publicado, que confirmó que la música elegida por el oyente mejoró la recuperación del estrés en 1,05 puntos y el nerviosismo en 1,30 puntos frente a un control con radio.",
@@ -184,14 +213,16 @@ export const activityTextEs: Record<string, Text> = {
   Hinkal: {
     label: "Desarrollo de software",
     title: "Pasante de ingeniería de software en Hinkal",
+    footnote: "Verano y otoño de 2026",
     description:
       "Hinkal es una startup que desarrolla un protocolo universal de privacidad y cumplimiento normativo diseñado para pagos, intercambios y liquidaciones de activos on-chain en blockchains públicas. Allí, diseñé y desarrollé interfaces que hacen accesibles las transacciones seguras en una amplia variedad de redes.",
     sections: [
       {
         heading: "Lo que hice",
         list: [
-          "Codesarrollé funciones para usuarios de creación de cuentas y consultas de atención al cliente mediante integración de API y diseño de interfaz adaptable.",
-          "Presenté los modelos de difusión y la arquitectura U-Net, incluido su marco técnico y casos de uso, al director ejecutivo y al director de tecnología.",
+          "Desarrollé funciones para usuarios y resolví problemas de conexión con aplicaciones descentralizadas y billeteras de criptomonedas mediante interfaces adaptables.",
+          "Desarrollé y gestioné conexiones de MongoDB junto con ingenieros sénior para resolver errores de creación de cuentas y mejorar el registro.",
+          "Presenté modelos de difusión y modelos World Action de robótica, sus marcos técnicos y casos de uso al director ejecutivo y al director de tecnología.",
           "Colaboré de forma interfuncional con ingenieros sénior y gerentes de producto en el desarrollo full-stack centrado en la seguridad.",
         ],
       },
@@ -203,16 +234,16 @@ export const activityTextEs: Record<string, Text> = {
   },
   "Hey, Blue!": {
     label: "Desarrollo de software",
-    title: "Pasante de software en Hey, Blue!",
+    title: "Pasante de ingeniería de software en Hey, Blue!",
+    footnote: "Primavera de 2026",
     description:
-      "Hey, Blue! es una organización sin fines de lucro que fomenta conexiones significativas entre los policías y los miembros de su comunidad, ofreciendo oportunidades intencionales para que las personas se conozcan y compartan experiencias positivas.",
+      "Colaboré con pequeños equipos remotos de pasantes de todo Estados Unidos para desarrollar nuevas versiones de la plataforma móvil de Hey, Blue! Contribuí con funciones móviles para prototipos de seguimiento de eventos e impacto, ayudando a los residentes a descubrir eventos comunitarios locales.",
     sections: [
       {
         heading: "Lo que creé",
         list: [
           "Colaboré en pequeños grupos ágiles de pasantes de todo EE. UU. para programar nuevas versiones de la plataforma móvil y planificar de forma eficaz en entornos remotos.",
-          "Desarrollé funciones móviles en proyectos de equipo de seguimiento de eventos e impacto, que permiten a los residentes descubrir eventos comunitarios locales.",
-          "Desarrollé funciones en un proyecto de equipo para crear prototipos de una experiencia de mapa inmersiva que permite a los usuarios visualizar su entorno en tiempo real.",
+          "Desarrollé funciones móviles junto con equipos de pasantes para prototipos de seguimiento de eventos e impacto, ayudando a los residentes a descubrir eventos comunitarios locales.",
         ],
       },
     ],
@@ -242,7 +273,7 @@ export const activityTextEs: Record<string, Text> = {
   Academics: {
     label: "Académico",
     title: "California High School, promoción 2028",
-    description: "GPA: 4,5 ponderado / 3,93 no ponderado. Cursos que incluyen:",
+    description: "GPA: 4,13 ponderado / 3,93 no ponderado. Cursos que incluyen:",
     highlights: ["AP Cálculo", "AP Informática", "AP Física", "Ingeniería"],
   },
   "UC San Diego COSMOS": {
@@ -255,9 +286,10 @@ export const activityTextEs: Record<string, Text> = {
     label: "Programa de verano",
     title: "Programa de Fundamentos de Ingeniería de UC Berkeley",
     description:
-      "Simulé la construcción de un puente en MATLAB y estudié termodinámica mediante el diseño de un motor Stirling.",
+      "Simulé la construcción de un puente en MATLAB, estudié termodinámica mediante el diseño de un motor Stirling y construí un prototipo con servomotor.",
   },
   Piano: {
+    sections: [{ heading: "Interpretación y composición", list: ["Pianista principal de la banda de jazz de mi escuela; recibí un premio a la excelencia en 2025.", "Compongo música MIDI original que combina estilos modernos y clásicos."] }],
     label: "Música",
     title: "Piano competitivo: Carnegie Hall, Stanford y más",
     description:

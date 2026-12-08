@@ -76,7 +76,7 @@ const storyEn = (
               </p>
               <p>
                 For a deeper understanding, I advanced research in audio processing during UC
-                San Diego&rsquo;s selective COSMOS program and through IEEE publications. These
+                San Diego&rsquo;s selective COSMOS program and through research accepted for publication by IEEE. These
                 experiences allowed me to address more complex challenges. I engineered a
                 sensory-safe online stage with AI monitors for marginalized musicians, and
                 developed an LLM-security framework for AI agents to prevent malicious activity,
@@ -120,7 +120,7 @@ const storyEs = (
     </p>
     <p>
       Para profundizar, avancé en la investigación de procesamiento de audio en el selectivo
-      programa COSMOS de UC San Diego y mediante publicaciones del IEEE. Estas experiencias me
+      programa COSMOS de UC San Diego y mediante investigaciones aceptadas para publicación por IEEE. Estas experiencias me
       permitieron abordar desafíos más complejos. Diseñé un escenario en línea sensorialmente seguro
       con monitores de IA para músicos marginados, y desarrollé un marco de seguridad para LLM que
       evita actividad maliciosa de agentes de IA, el cual también ganó un hackathon. Tres pasantías

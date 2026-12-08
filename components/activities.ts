@@ -55,16 +55,39 @@ export type Activity = {
 };
 
 export const activities: Activity[] = [
+{
+  "name": "Agent-Secure",
+  "filter": "Projects",
+  "label": "AI & Security",
+  "title": "Agent-Secure: Security for Autonomous AI Agents",
+  "description": "I developed a security framework that checks AI assistants’ actions before they access files or run commands, with a dashboard for monitoring risks and approving actions.",
+  "sections": [
+    {
+      "heading": "What I built",
+      "list": [
+        "Safeguards that flag suspicious activity, protect sensitive information, and pause risky actions for human approval.",
+        "Contextual intent-alignment checks, data-sensitivity scanners, anomaly freezes, and adaptive token limits.",
+        "A dashboard with risk gauges, approval controls, and an execution workspace."
+      ]
+    },
+    {
+      "heading": "Recognition",
+      "list": [
+        "First Prize, Voice Cursor Hackathon · June 2026"
+      ]
+    }
+  ]
+},
   {
     name: "Open Hearth",
     filter: "Projects",
     label: "Accessibility Technology",
-    title: "Open Hearth: An Open Mic for Every Musician",
+    title: "OpenHearth: An Open Mic for Every Musician",
     // Vertical promo reel, re-encoded for the web (silent, 540px wide)
     video: "/videos/openhearth.mp4",
     videoFit: "contain",
     description:
-      "A free online open mic for neurodivergent and underrepresented musicians: no toxicity, no judgment, no pressure. Open Hearth now connects 120+ musicians and listeners across India and the United States.",
+      "A free online open mic for neurodivergent and underrepresented musicians: no toxicity, no judgment, no pressure. OpenHearth now connects 150+ musicians and listeners across India and the United States.",
     sections: [
       {
         heading: "What I built",
@@ -77,7 +100,10 @@ export const activities: Activity[] = [
       {
         heading: "Real-world outcomes",
         list: [
-          "120+ platform users, including musicians and audience members.",
+          "150+ platform users, including musicians and audience members.",
+          "Hosted five live concerts across the United States and India.",
+          "All 16 musicians received their first opportunity to perform for a global audience.",
+          "50% of the musicians expressed interest in performing again.",
           "Added AI-monitored chat for toxic comments and rewrote outreach around each nonprofit’s mission and its users’ needs, both in response to early feedback.",
         ],
       },
@@ -160,7 +186,7 @@ export const activities: Activity[] = [
       {
         heading: "Real-world outcomes",
         list: [
-          "Accepted for publication at IEEE SoutheastCon 2027.",
+          "Accepted for publication by IEEE.",
           "92% test accuracy classifying five vessel motors (four outboard combustion motors and one electric) from underwater audio.",
           "A 1 KB logistic regression model matched a 3.2 MB neural network, about 3,000 times smaller and suited to low-power ocean sensors.",
         ],
@@ -194,7 +220,7 @@ export const activities: Activity[] = [
       {
         heading: "Real-world outcomes",
         list: [
-          "Accepted for publication at IEEE SoutheastCon 2027.",
+          "Accepted for publication by IEEE.",
           "94% accuracy telling calm from stressed states on wrist heart-signal data.",
           "Heart rate from smartphone-camera video within 6.5 BPM on average, with a quality gate that screens out unusable recordings at 78% accuracy.",
           "Replicated a published music study, confirming that self-selected music improved stress recovery by 1.05 points and nervousness by 1.30 points over an active radio control.",
@@ -253,6 +279,7 @@ export const activities: Activity[] = [
     filter: "Internships",
     label: "Software Development",
     title: "Software Engineering Intern at Hinkal",
+    footnote: "Summer and Fall 2026",
     // Hinkal's LinkedIn post, embedded with LinkedIn's own player (compact = video only)
     embed: "https://www.linkedin.com/embed/feed/update/urn:li:activity:7515470442913202176?compact=1",
     description:
@@ -261,8 +288,9 @@ export const activities: Activity[] = [
       {
         heading: "What I did",
         list: [
-          "Co-developed user-facing features for account creation and customer support queries using API integration and responsive UI design.",
-          "Presented diffusion models and U-Net architecture, including the technical framework and use cases, to the CEO and CTO.",
+          "Developed user-facing features and troubleshot connections to decentralized apps and crypto wallets with responsive UI.",
+          "Co-built and managed MongoDB database connections with senior engineers to resolve errors during account creation and improve the sign-up process.",
+          "Presented diffusion models and World Action models in robotics, including their technical frameworks and use cases, to the CEO and CTO.",
           "Collaborated cross-functionally with senior engineers and product managers on security-focused full-stack development.",
         ],
       },
@@ -276,20 +304,20 @@ export const activities: Activity[] = [
     name: "Hey, Blue!",
     filter: "Internships",
     label: "Software Development",
-    title: "Software Intern at Hey, Blue!",
+    title: "Software Engineering Intern at Hey, Blue!",
+    footnote: "Spring 2026",
     // Phone screen recording from the heyblue.us landing page
     video: "/videos/heyblue.mp4",
     videoFit: "contain",
     logo: "/photos/heyblue-logo.webp",
     description:
-      "Hey, Blue! is a nonprofit that facilitates meaningful connections between police officers and members of their community by offering intentional opportunities for individuals to meet and share positive experiences.",
+      "I collaborated with small, remote teams of interns across the United States to develop new versions of Hey, Blue!’s mobile platform. My contributions included mobile features for event- and impact-tracking prototypes, helping residents discover local community events.",
     sections: [
       {
         heading: "What I built",
         list: [
           "Collaborated in small agile groups of interns across the US to code new versions of the mobile platform and plan effectively in remote environments.",
-          "Built mobile features on team projects for event and impact tracking, letting residents discover local community events.",
-          "Built features on a team project prototyping an immersive map experience that lets users visualize their surroundings in real time.",
+          "Built mobile features in collaboration with intern project teams on event- and impact-tracking prototypes, helping residents discover local community events.",
         ],
       },
     ],
@@ -329,7 +357,7 @@ export const activities: Activity[] = [
     title: "California High School, Class of 2028",
     // Grizzly logo from chs.srvusd.net
     image: "/photos/cal-high-logo-tile.jpg",
-    description: "GPA: 4.5 weighted / 3.93 unweighted. Coursework includes:",
+    description: "GPA: 4.13 weighted / 3.93 unweighted. Coursework includes:",
     highlights: ["AP Calculus", "AP Computer Science", "AP Physics", "Engineering"],
   },
   {
@@ -360,10 +388,18 @@ export const activities: Activity[] = [
       { src: "/photos/berkeley-lab.jpg", alt: "Students gathered around lab equipment at UC Berkeley" },
     ],
     description:
-      "I simulated bridge construction in MATLAB and studied thermodynamics through the design of a Stirling engine.",
+      "I simulated bridge construction in MATLAB, studied thermodynamics through the design of a Stirling engine, and built a servo-motor prototype.",
   },
+{
+  "name": "Blue Ocean",
+  "filter": "Academics & Enrichment",
+  "label": "Entrepreneurship",
+  "title": "Blue Ocean Student Entrepreneurs Mini-Course",
+  "description": "Completed the Blue Ocean Student Entrepreneurs Mini-Course and earned a certificate."
+},
   {
     name: "Piano",
+    sections: [{ heading: "Performance and composition", list: ["Lead pianist in my school jazz band; received an excellence award in 2025.", "Compose original MIDI music blending modern and classical styles."] }],
     filter: "Music",
     label: "Music",
     title: "Competitive Piano: Carnegie Hall, Stanford & Beyond",
