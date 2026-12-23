@@ -27,6 +27,7 @@ export const awardGroups: AwardGroup[] = [
       { src: "/photos/awards/special-venue.jpg", alt: "Special Venue Music Awards", width: 280, height: 120 },
     ],
     awards: [
+      { title: "Second place in piano, Charleston International Music Competition · December 2026", titleEs: "Segundo lugar en piano, Charleston International Music Competition · diciembre de 2026" },
       { title: "First place in piano, Special Venue Music at Stanford University · May 2026", titleEs: "Primer lugar en piano, Special Venue Music en la Universidad de Stanford · mayo de 2026" },
       { title: "First place in piano, Berlin Grand Prize Virtuoso · February 2026", titleEs: "Primer lugar en piano, Berlin Grand Prize Virtuoso · febrero de 2026" },
       { title: "Second place in piano, International Youth Music · January 2026", titleEs: "Segundo lugar en piano, International Youth Music · enero de 2026" },
